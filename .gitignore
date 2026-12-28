@@ -1,0 +1,29 @@
+# Python environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+*.bak
+
+# Private original source media & heavy raw renders
+input/
+output/
+assets/audio/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local env & OS
+.env*
+.DS_Store
+*.log
+
+# Superseded web media (active site uses love-hero-*)
+public/media/love-animation.mp4
+public/media/poster.webp
+
+# Vercel
+.vercel
